@@ -2,6 +2,10 @@
 
 This directory contains the complete simulation setup for the **AIoT Faculty Sensor Monitoring Project** using an ESP32 in Wokwi.
 
+Working file link
+
+file:///C:/Users/Dharani%20G/OneDrive/Documents/Desktop/New%20folder/index.html
+
 ## Hardware Schematic Overview
 
 - **Microcontroller**: ESP32 DevKit v4
